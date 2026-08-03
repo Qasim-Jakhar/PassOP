@@ -1,0 +1,17 @@
+.nav::selection, .foot::selection{
+background-color: rgb(108, 138, 150);
+}
+
+.manager::selection{
+    background-color: rgb(121, 202, 128);
+}
+
+::-webkit-scrollbar{
+    background-color: #b3bdbe;
+    width: 5px;
+}
+::-webkit-scrollbar-thumb{
+    background: linear-gradient(to bottom,rgb(2, 77, 36) 1px,#63966b 300px, rgb(2, 49, 2) 400px)
+    /* background-color: rgb(2, 77, 36); */
+    
+}
