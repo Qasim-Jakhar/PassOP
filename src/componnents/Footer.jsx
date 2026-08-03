@@ -13,7 +13,7 @@ const Footer = () => {
             </span>
             </div>
             <div className='flex justify-center items-center'>
-                Created by <img width={25} className='mx-3' src="heart.svg" alt="Love" /> by Qasim-Jakhar
+                Created with <img width={25} className='mx-3' src="heart.svg" alt="Love" /> by Qasim-Jakhar
             </div>
     </div>
   )
