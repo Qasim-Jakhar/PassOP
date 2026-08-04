@@ -22,7 +22,7 @@ const Navbar = () => {
             <a href="#" className='hover:font-bold'>Contact</a>
         </li>
       </ul> */}
-      <button title='View source on Github' onClick={()=>location.href="https://github.com/Qasim-Jakhar/PassOP" className='bg-green-900 flex gap-4 text-xl rounded-md px-6 py-2 items-center ring-white ring-1'>
+      <button title='View source on Github' onClick={()=>location.href="https://github.com/Qasim-Jakhar/PassOP"} className='bg-green-900 flex gap-4 text-xl rounded-md px-6 py-2 items-center ring-white ring-1'>
         <svg className=''
       xmlns="http://www.w3.org/2000/svg"
       width={34}
