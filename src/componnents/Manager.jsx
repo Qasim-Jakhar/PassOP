@@ -166,7 +166,7 @@ const Manager = () => {
           {passwordArray.length != 0 &&
             <table className="table-auto rounded-xl overflow-hidden md:w-full w-screen mb-5">
               <thead className='bg-green-700 text-white'>
-                <tr className='flex justify-between md:w-full w-screen px-10 py-2'>
+                <tr className='flex justify-between gap-5 overflow-auto md:w-full w-screen px-10 py-2'>
                   <th className='py-2'>Site-Name</th>
                   <th className='py-2'>Username</th>
                   <th className='py-2'>Password</th>
@@ -176,19 +176,19 @@ const Manager = () => {
               <tbody className='bg-green-100'>
 
                 {passwordArray.map((item, index) => {
-                  return <tr key={index} className='flex justify-between md:w-full w-screen px-10 py-2'>
+                  return <tr key={index} className='flex justify-between overflow-auto md:w-full w-screen md:px-10 px-1 py-2'>
 
-                    <td className='py-2 flex justify-center items-center gap-3 '>
+                    <td className='py-2 flex justify-center items-center gap-3 md:px-0 pr-3'>
                       <a href={item.site} target='_blank'>{item.site}</a>
                       <span onClick={() => copyText(item.site)}> <CopyIcon size={30} /></span>
                     </td>
 
-                    <td className='py-2 flex justify-center items-center gap-3 '>
+                    <td className='py-2 flex justify-center items-center gap-3 pr-3 md:px-0'>
                       {item.username}
                       <span onClick={() => copyText(item.username)}> <CopyIcon size={30} /></span>
                     </td>
 
-                    <td className='py-2 flex justify-center items-center gap-3 '>
+                    <td className='py-2 flex justify-center items-center gap-3 pr-3 md:px-0'>
                       {"*".repeat(item.password.length)}
                       <span onClick={() => copyText(item.password)}> <CopyIcon size={30} /></span>
                     </td>
